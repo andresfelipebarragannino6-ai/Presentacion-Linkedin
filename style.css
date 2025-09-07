@@ -1,0 +1,73 @@
+/* Importa tipografías desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* El selector universal (*) quita márgenes y rellenos por defecto */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilos generales del cuerpo */
+body {
+    background-color: #000000;  /* Fondo negro */
+    color: #F6F6F6;             /* Texto en gris claro (casi blanco) */
+    height: 100vh;              /* Ocupa toda la altura de la ventana */
+    box-sizing: border-box;     /* Incluye padding y borde dentro del tamaño total de los elementos */
+}
+
+/* Estilo para el texto destacado con <strong> */
+.titulo-destaque { 
+    color: #22D4FD;  /* Azul celeste brillante */
+}
+
+/* Contenedor principal con flexbox */
+.presentacion {
+    display: flex;               /* Activa flexbox para alinear elementos */
+    align-items: center;         /* Centra verticalmente */
+    margin: 15% 15%;                 /* Márgenes alrededor del contenedor */
+    justify-content: space-between; /* Espacio entre el texto y la imagen */
+}
+
+/* Sección de contenido con un ancho fijo */
+.presentacion__contenido {
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Estilo del título principal */
+.presentacion__contenido__titulo {
+    font-size: 36px;                 /* Tamaño de letra grande */
+    font-family: "Krona One", sans-serif; /* Fuente Krona One */
+}
+
+/* ✅ Clase corregida: coincide con el HTML */
+.presentacion__contenido__parrafo {
+    font-family: "Montserrat", sans-serif; /* Fuente Montserrat */
+    font-size: 24px;                        /* Tamaño de letra más grande */
+}
+
+.presentacion__enlaces{
+   display:  flex;
+   justify-content: space-between; 
+}
+
+.presentacion__enlaces_link{
+    width: 280px;
+    background-color: #22D4FD;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 16px;
+    font-family: "Montserrat", sans-serif; /* Fuente Montserrat */
+    font-size: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    color: black
+}
+
+.presentacion__imagen {
+    width: 500px;   /* Ancho reducido a 60 píxeles */
+    height: 500px;  /* Alto reducido a 60 píxeles */
+    object-fit: cover; /* Mantiene la proporción sin deformar la imagen */
+}
